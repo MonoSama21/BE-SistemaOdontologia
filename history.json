@@ -1,11 +1,11 @@
 [
   {
-    "id": "48727191970",
-    "runNumber": 242,
-    "tag": "@dailyTests",
+    "id": "48940610186",
+    "runNumber": 243,
+    "tag": "@postLoginRolAuxiliar",
     "ambiente": "QA",
-    "date": "2026-12-11T06:18:05Z",
-    "dateFormatted": "11/12/2026 01:18",
+    "date": "2026-12-12T06:16:06Z",
+    "dateFormatted": "12/12/2026 01:16",
     "total": 0,
     "passed": 0,
     "failed": 0,
@@ -15,7 +15,7 @@
     "commit": "05a348a488036cf29503db2159a15ade492bb50e",
     "commitShort": "05a348a",
     "actor": "MonoSama21",
-    "reportUrl": "https://MonoSama21.github.io/BE-SistemaOdontologia/reports/242/karate-summary.html",
-    "actionsUrl": "https://github.com/MonoSama21/BE-SistemaOdontologia/actions/runs/48727191970"
+    "reportUrl": "https://MonoSama21.github.io/BE-SistemaOdontologia/reports/243/karate-summary.html",
+    "actionsUrl": "https://github.com/MonoSama21/BE-SistemaOdontologia/actions/runs/48940610186"
   }
 ]
